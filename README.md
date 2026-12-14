@@ -14,10 +14,8 @@ blockchain.
 ## Install
 
 ```sh
-npm install github:ergoscan/ergoscan-js
+npm install ergoscan
 ```
-
-The package is not on the npm registry yet. Installing from GitHub builds it on install.
 
 The package is ESM only (`import`, not `require`).
 
