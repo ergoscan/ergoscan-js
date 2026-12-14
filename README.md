@@ -9,6 +9,7 @@ blockchain.
   timers, which Node 18+, Deno, Bun and browsers all have.
 - Typed responses, written from real answers of the API.
 - Amounts stay exact: nanoERG and token amounts are strings, with BigInt helpers to format them.
+  A few list fields are still JSON numbers; see [Amounts are strings](#amounts-are-strings).
 
 ## Install
 
