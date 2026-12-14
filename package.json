@@ -1,0 +1,52 @@
+{
+  "name": "ergoscan",
+  "version": "0.1.0",
+  "description": "TypeScript client for the ErgoScan API (api.ergoscan.me): Ergo blocks, transactions, boxes, addresses, tokens, prices and stats.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "clean": "node -e \"for (const d of ['dist','build-test']) require('node:fs').rmSync(d,{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run build && npm run build:test && node --test build-test/test/amounts.test.js build-test/test/client.test.js build-test/test/live.test.js",
+    "test:live": "npm run build && npm run build:test && node --test build-test/test/live.test.js",
+    "prepublishOnly": "npm test",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "ergo",
+    "ergoscan",
+    "blockchain",
+    "explorer",
+    "api",
+    "client",
+    "utxo"
+  ],
+  "repository": "github:ergoscan/ergoscan-js",
+  "homepage": "https://api.ergoscan.me/docs",
+  "bugs": {
+    "url": "https://github.com/ergoscan/ergoscan/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "typescript": "~5.9.3"
+  }
+}
