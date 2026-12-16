@@ -11,6 +11,9 @@ blockchain.
 - Amounts stay exact: nanoERG and token amounts are strings, with BigInt helpers to format them.
   A few list fields are still JSON numbers; see [Amounts are strings](#amounts-are-strings).
 
+For an AI assistant rather than code, add `https://mcp.ergoscan.me` to it as an MCP server
+([ergoscan/mcp](https://github.com/ergoscan/mcp)).
+
 ## Install
 
 ```sh
